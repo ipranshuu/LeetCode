@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0075-sort-colors](https://github.com/ipranshuu/LeetCode/tree/master/0075-sort-colors) |
 | [0283-move-zeroes](https://github.com/ipranshuu/LeetCode/tree/master/0283-move-zeroes) |
+| [1929-concatenation-of-array](https://github.com/ipranshuu/LeetCode/tree/master/1929-concatenation-of-array) |
 ## Two Pointers
 |  |
 | ------- |
@@ -36,4 +37,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/ipranshuu/LeetCode/tree/master/0013-roman-to-integer) |
+## Simulation
+|  |
+| ------- |
+| [1929-concatenation-of-array](https://github.com/ipranshuu/LeetCode/tree/master/1929-concatenation-of-array) |
 <!---LeetCode Topics End-->
